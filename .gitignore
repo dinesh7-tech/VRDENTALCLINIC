@@ -16,6 +16,8 @@ dist-ssr
 .nitro
 .vite/
 .vite
+.vercel/
+.vercel
 *.local
 
 # Wrangler / Cloudflare
